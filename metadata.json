@@ -1,0 +1,6 @@
+{
+  "name": "Gaurs Fast Educator",
+  "description": "Learn languages, prepare for Olympiads, master Vedic Maths shortcuts, and read NCERT concepts with interactive flashcards, quizzes, streaks, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

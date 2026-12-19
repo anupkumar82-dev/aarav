@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Gaurs Fast Educator</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_languages">Languages</string>
+    <string name="nav_study">Study</string>
+    <string name="nav_progress">Progress</string>
+    <string name="streak_label">Day Streak</string>
+    <string name="daily_goal_label">Daily Goal</string>
+    <string name="continue_learning">Continue Learning</string>
+    <string name="explore_tracks">Explore Tracks</string>
+    <string name="start_quiz">Take Quiz</string>
+    <string name="mark_as_read">Mark as Read</string>
+    <string name="marked_read">Completed</string>
+    <string name="flip_hint">Tap card to reveal translation</string>
+    <string name="local_storage_note">All streaks, flashcards, reading progress, and quiz history are saved locally on this device.</string>
+</resources>
